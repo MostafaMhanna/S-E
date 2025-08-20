@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Professional Hardware Store for quality construction supplies and competitive prices">
+    <meta name="keywords" content="contact, hardware store, construction supplies, customer service">
+    <title>Contact Us - Professional Hardware Store</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" type="image/x-icon" href="./favicon.ico">
+</head>
+<body id="kontaktBody">
+    <!-- Professional Navigation Header -->
+    <header role="banner">
+        <nav id="top_menu" role="navigation" aria-label="Main navigation">
+            <div class="navbar-container">
+                <div class="navbar-logo">
+                    <img src="./Images/Logo.jpg" alt="Professional Hardware Store Logo" class="logo-img">
+                </div>
+                <ul id="m_horizontal">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content Area -->
+    <main role="main" class="contact-main">
+        <!-- Contact Hero Section -->
+        <section class="contact-hero" aria-labelledby="contact-title">
+            <div class="contact-hero-content">
+                <h1 id="contact-title" class="contact-title">Contact Us</h1>
+                <p class="contact-subtitle">Get in touch for quality construction supplies and competitive prices</p>
+            </div>
+        </section>
+
+        <!-- Contact Information Section -->
+        <section class="contact-info-section" aria-labelledby="contact-info-title">
+            <div class="contact-container">
+                <div class="contact-card">
+                    <h2 id="contact-info-title" class="contact-section-title">Get In Touch</h2>
+
+                    <div class="contact-grid">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Phone</h3>
+                                <p>0964882943</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Email</h3>
+                                <p>nooreldeinsyria@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Address</h3>
+                                <p>Ain Tarma</p>
+                                <p>Alkosor street, Syria</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-cta">
+                        <p class="contact-message">Ready to discuss your construction supply needs? Contact us today for competitive prices and professional service.</p>
+                        <button class="home-button">
+                            <a href="index.html">View Our Products</a>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo" class="site-footer">
+        <div class="footer-content">
+            <p>&copy; <span class="current-year"></span> Professional Hardware Store. Quality construction supplies and tools.</p>
+            <p>Your trusted partner for all construction and hardware needs.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for current year -->
+    <script>
+        const date = new Date();
+        const year = date.getFullYear();
+        document.querySelector('.current-year').textContent = year;
+    </script>
+</body>
+</html>
